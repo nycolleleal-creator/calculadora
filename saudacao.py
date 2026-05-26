@@ -1,4 +1,7 @@
 def saudacao(nycolle)
-  return f'Boa tarde,{nycolle}
+  return f'tenh um otimo final de semana,{nycolle}
 
-print(saudacao('Nycolle'))
+def soma(n1,n2):
+    resultado = n1 + n2
+    return(resultado)
+
